@@ -30,17 +30,16 @@ Price forecasts are easy to get wrong in a way that looks right: a random train/
 ## Project structure
 
 ```
-bitcoin_price_pridcation.ipynb   # notebook (Colab)
-bitcoin_prdication.py            # script export of the notebook
-images/                          # charts from the notebook
-snapshots.zip                    # original chart archive
+bitcoin_price_forecasting.ipynb   # notebook (Colab)
+bitcoin_forecasting.py            # script export of the notebook
+images/                           # charts from the notebook
 ```
 
 ## Run it
 
 ```bash
 pip install requests pandas numpy matplotlib seaborn scikit-learn tensorflow
-python bitcoin_prdication.py      # or open the notebook in Jupyter / Colab
+python bitcoin_forecasting.py     # or open the notebook in Jupyter / Colab
 ```
 
 The CoinGecko public API needs no key; free-tier rate limits apply.
